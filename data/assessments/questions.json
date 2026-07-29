@@ -1,0 +1,1756 @@
+{
+  "version": 1,
+  "lastUpdated": "2026-02-07T00:00:00Z",
+  "totalQuestions": 30,
+  "questionsPerAssessment": 10,
+  "categories": [
+    "problem-solving",
+    "decision-making",
+    "risk-tolerance",
+    "team-dynamics",
+    "career-stage",
+    "business-model",
+    "goal-orientation",
+    "time-horizon"
+  ],
+  "questions": [
+    {
+      "questionId": "q001",
+      "text": "How do you typically approach a new business challenge?",
+      "type": "multiple-choice",
+      "options": [
+        {
+          "optionId": "a",
+          "text": "Research best practices and ask mentors for guidance",
+          "personaSignals": {
+            "starting-out": 0.9,
+            "corporate": 0.3,
+            "startup": 0.2,
+            "serial-entrepreneur": 0.1,
+            "seasoned-veteran": 0.2
+          }
+        },
+        {
+          "optionId": "b",
+          "text": "Convene a cross-functional team and follow our established process",
+          "personaSignals": {
+            "starting-out": 0.2,
+            "corporate": 0.9,
+            "startup": 0.1,
+            "serial-entrepreneur": 0.3,
+            "seasoned-veteran": 0.4
+          }
+        },
+        {
+          "optionId": "c",
+          "text": "Move fast, test assumptions, and pivot based on customer feedback",
+          "personaSignals": {
+            "starting-out": 0.3,
+            "corporate": 0.1,
+            "startup": 0.9,
+            "serial-entrepreneur": 0.7,
+            "seasoned-veteran": 0.3
+          }
+        },
+        {
+          "optionId": "d",
+          "text": "Draw on pattern recognition from similar situations I've handled",
+          "personaSignals": {
+            "starting-out": 0.1,
+            "corporate": 0.4,
+            "startup": 0.3,
+            "serial-entrepreneur": 0.9,
+            "seasoned-veteran": 0.9
+          }
+        }
+      ],
+      "category": "problem-solving",
+      "weight": 1.0,
+      "active": true,
+      "createdAt": "2026-02-07T00:00:00Z"
+    },
+    {
+      "questionId": "q002",
+      "text": "What best describes your current work situation?",
+      "type": "multiple-choice",
+      "options": [
+        {
+          "optionId": "a",
+          "text": "Entry-level or early-career role at a company",
+          "personaSignals": {
+            "starting-out": 1.0,
+            "corporate": 0.2,
+            "startup": 0.1,
+            "serial-entrepreneur": 0.0,
+            "seasoned-veteran": 0.0
+          }
+        },
+        {
+          "optionId": "b",
+          "text": "Mid-to-senior role at a large organization",
+          "personaSignals": {
+            "starting-out": 0.1,
+            "corporate": 1.0,
+            "startup": 0.1,
+            "serial-entrepreneur": 0.2,
+            "seasoned-veteran": 0.4
+          }
+        },
+        {
+          "optionId": "c",
+          "text": "Founder or early employee at my first startup",
+          "personaSignals": {
+            "starting-out": 0.3,
+            "corporate": 0.0,
+            "startup": 1.0,
+            "serial-entrepreneur": 0.2,
+            "seasoned-veteran": 0.1
+          }
+        },
+        {
+          "optionId": "d",
+          "text": "Running or advising multiple ventures simultaneously",
+          "personaSignals": {
+            "starting-out": 0.0,
+            "corporate": 0.1,
+            "startup": 0.2,
+            "serial-entrepreneur": 1.0,
+            "seasoned-veteran": 0.7
+          }
+        },
+        {
+          "optionId": "e",
+          "text": "Executive, board member, or senior advisor across industries",
+          "personaSignals": {
+            "starting-out": 0.0,
+            "corporate": 0.3,
+            "startup": 0.0,
+            "serial-entrepreneur": 0.6,
+            "seasoned-veteran": 1.0
+          }
+        }
+      ],
+      "category": "career-stage",
+      "weight": 1.5,
+      "active": true,
+      "createdAt": "2026-02-07T00:00:00Z"
+    },
+    {
+      "questionId": "q003",
+      "text": "When making important business decisions, you tend to:",
+      "type": "multiple-choice",
+      "options": [
+        {
+          "optionId": "a",
+          "text": "Seek guidance from supervisors or more experienced colleagues",
+          "personaSignals": {
+            "starting-out": 0.9,
+            "corporate": 0.4,
+            "startup": 0.1,
+            "serial-entrepreneur": 0.0,
+            "seasoned-veteran": 0.1
+          }
+        },
+        {
+          "optionId": "b",
+          "text": "Analyze data thoroughly and build consensus across stakeholders",
+          "personaSignals": {
+            "starting-out": 0.3,
+            "corporate": 0.9,
+            "startup": 0.3,
+            "serial-entrepreneur": 0.4,
+            "seasoned-veteran": 0.6
+          }
+        },
+        {
+          "optionId": "c",
+          "text": "Trust your gut and move quickly with imperfect information",
+          "personaSignals": {
+            "starting-out": 0.2,
+            "corporate": 0.1,
+            "startup": 0.9,
+            "serial-entrepreneur": 0.8,
+            "seasoned-veteran": 0.5
+          }
+        },
+        {
+          "optionId": "d",
+          "text": "Consider long-term implications and historical precedents",
+          "personaSignals": {
+            "starting-out": 0.1,
+            "corporate": 0.5,
+            "startup": 0.2,
+            "serial-entrepreneur": 0.6,
+            "seasoned-veteran": 0.9
+          }
+        }
+      ],
+      "category": "decision-making",
+      "weight": 1.2,
+      "active": true,
+      "createdAt": "2026-02-07T00:00:00Z"
+    },
+    {
+      "questionId": "q004",
+      "text": "Your biggest business challenge right now is:",
+      "type": "multiple-choice",
+      "options": [
+        {
+          "optionId": "a",
+          "text": "Learning professional norms and building credibility",
+          "personaSignals": {
+            "starting-out": 1.0,
+            "corporate": 0.2,
+            "startup": 0.1,
+            "serial-entrepreneur": 0.0,
+            "seasoned-veteran": 0.0
+          }
+        },
+        {
+          "optionId": "b",
+          "text": "Navigating organizational politics and driving change",
+          "personaSignals": {
+            "starting-out": 0.2,
+            "corporate": 1.0,
+            "startup": 0.1,
+            "serial-entrepreneur": 0.2,
+            "seasoned-veteran": 0.3
+          }
+        },
+        {
+          "optionId": "c",
+          "text": "Finding product-market fit with limited resources",
+          "personaSignals": {
+            "starting-out": 0.1,
+            "corporate": 0.0,
+            "startup": 1.0,
+            "serial-entrepreneur": 0.3,
+            "seasoned-veteran": 0.1
+          }
+        },
+        {
+          "optionId": "d",
+          "text": "Scaling systems across multiple ventures or initiatives",
+          "personaSignals": {
+            "starting-out": 0.0,
+            "corporate": 0.2,
+            "startup": 0.2,
+            "serial-entrepreneur": 1.0,
+            "seasoned-veteran": 0.6
+          }
+        },
+        {
+          "optionId": "e",
+          "text": "Legacy planning, succession, or strategic portfolio decisions",
+          "personaSignals": {
+            "starting-out": 0.0,
+            "corporate": 0.1,
+            "startup": 0.0,
+            "serial-entrepreneur": 0.4,
+            "seasoned-veteran": 1.0
+          }
+        }
+      ],
+      "category": "career-stage",
+      "weight": 1.3,
+      "active": true,
+      "createdAt": "2026-02-07T00:00:00Z"
+    },
+    {
+      "questionId": "q005",
+      "text": "How comfortable are you with business uncertainty?",
+      "type": "multiple-choice",
+      "options": [
+        {
+          "optionId": "a",
+          "text": "I prefer clear direction and proven paths",
+          "personaSignals": {
+            "starting-out": 0.8,
+            "corporate": 0.7,
+            "startup": 0.1,
+            "serial-entrepreneur": 0.1,
+            "seasoned-veteran": 0.2
+          }
+        },
+        {
+          "optionId": "b",
+          "text": "I can handle it with proper planning and risk mitigation",
+          "personaSignals": {
+            "starting-out": 0.4,
+            "corporate": 0.9,
+            "startup": 0.4,
+            "serial-entrepreneur": 0.5,
+            "seasoned-veteran": 0.7
+          }
+        },
+        {
+          "optionId": "c",
+          "text": "I embrace it—uncertainty means opportunity",
+          "personaSignals": {
+            "starting-out": 0.2,
+            "corporate": 0.1,
+            "startup": 1.0,
+            "serial-entrepreneur": 0.9,
+            "seasoned-veteran": 0.5
+          }
+        },
+        {
+          "optionId": "d",
+          "text": "Very comfortable—I've weathered many cycles and know what matters",
+          "personaSignals": {
+            "starting-out": 0.0,
+            "corporate": 0.3,
+            "startup": 0.3,
+            "serial-entrepreneur": 0.8,
+            "seasoned-veteran": 1.0
+          }
+        }
+      ],
+      "category": "risk-tolerance",
+      "weight": 1.1,
+      "active": true,
+      "createdAt": "2026-02-07T00:00:00Z"
+    },
+    {
+      "questionId": "q006",
+      "text": "How would you describe your professional network?",
+      "type": "multiple-choice",
+      "options": [
+        {
+          "optionId": "a",
+          "text": "Still building—mostly peers and a few mentors",
+          "personaSignals": {
+            "starting-out": 1.0,
+            "corporate": 0.2,
+            "startup": 0.3,
+            "serial-entrepreneur": 0.0,
+            "seasoned-veteran": 0.0
+          }
+        },
+        {
+          "optionId": "b",
+          "text": "Strong within my company and industry vertical",
+          "personaSignals": {
+            "starting-out": 0.3,
+            "corporate": 1.0,
+            "startup": 0.2,
+            "serial-entrepreneur": 0.3,
+            "seasoned-veteran": 0.4
+          }
+        },
+        {
+          "optionId": "c",
+          "text": "Growing with other founders, investors, and startup ecosystem",
+          "personaSignals": {
+            "starting-out": 0.2,
+            "corporate": 0.1,
+            "startup": 1.0,
+            "serial-entrepreneur": 0.7,
+            "seasoned-veteran": 0.3
+          }
+        },
+        {
+          "optionId": "d",
+          "text": "Extensive across multiple industries and functional areas",
+          "personaSignals": {
+            "starting-out": 0.0,
+            "corporate": 0.3,
+            "startup": 0.2,
+            "serial-entrepreneur": 0.9,
+            "seasoned-veteran": 1.0
+          }
+        }
+      ],
+      "category": "team-dynamics",
+      "weight": 1.0,
+      "active": true,
+      "createdAt": "2026-02-07T00:00:00Z"
+    },
+    {
+      "questionId": "q007",
+      "text": "When you think about the next 5 years, you prioritize:",
+      "type": "multiple-choice",
+      "options": [
+        {
+          "optionId": "a",
+          "text": "Career growth and skill development",
+          "personaSignals": {
+            "starting-out": 1.0,
+            "corporate": 0.4,
+            "startup": 0.3,
+            "serial-entrepreneur": 0.1,
+            "seasoned-veteran": 0.1
+          }
+        },
+        {
+          "optionId": "b",
+          "text": "Climbing the corporate ladder to VP or C-suite",
+          "personaSignals": {
+            "starting-out": 0.3,
+            "corporate": 1.0,
+            "startup": 0.0,
+            "serial-entrepreneur": 0.1,
+            "seasoned-veteran": 0.2
+          }
+        },
+        {
+          "optionId": "c",
+          "text": "Scaling this business to exit or profitability",
+          "personaSignals": {
+            "starting-out": 0.1,
+            "corporate": 0.0,
+            "startup": 1.0,
+            "serial-entrepreneur": 0.6,
+            "seasoned-veteran": 0.2
+          }
+        },
+        {
+          "optionId": "d",
+          "text": "Building a portfolio of successful ventures",
+          "personaSignals": {
+            "starting-out": 0.0,
+            "corporate": 0.1,
+            "startup": 0.3,
+            "serial-entrepreneur": 1.0,
+            "seasoned-veteran": 0.5
+          }
+        },
+        {
+          "optionId": "e",
+          "text": "Impact, mentorship, legacy, and giving back",
+          "personaSignals": {
+            "starting-out": 0.1,
+            "corporate": 0.2,
+            "startup": 0.1,
+            "serial-entrepreneur": 0.4,
+            "seasoned-veteran": 1.0
+          }
+        }
+      ],
+      "category": "goal-orientation",
+      "weight": 1.3,
+      "active": true,
+      "createdAt": "2026-02-07T00:00:00Z"
+    },
+    {
+      "questionId": "q008",
+      "text": "Your relationship with business risk is:",
+      "type": "multiple-choice",
+      "options": [
+        {
+          "optionId": "a",
+          "text": "Cautious—I value stability and steady progress",
+          "personaSignals": {
+            "starting-out": 0.7,
+            "corporate": 0.8,
+            "startup": 0.1,
+            "serial-entrepreneur": 0.2,
+            "seasoned-veteran": 0.3
+          }
+        },
+        {
+          "optionId": "b",
+          "text": "Calculated—I take big bets when odds are in my favor",
+          "personaSignals": {
+            "starting-out": 0.2,
+            "corporate": 0.3,
+            "startup": 0.9,
+            "serial-entrepreneur": 0.9,
+            "seasoned-veteran": 0.7
+          }
+        },
+        {
+          "optionId": "c",
+          "text": "Experienced—I know which risks matter and which don't",
+          "personaSignals": {
+            "starting-out": 0.0,
+            "corporate": 0.4,
+            "startup": 0.3,
+            "serial-entrepreneur": 0.8,
+            "seasoned-veteran": 1.0
+          }
+        }
+      ],
+      "category": "risk-tolerance",
+      "weight": 1.1,
+      "active": true,
+      "createdAt": "2026-02-07T00:00:00Z"
+    },
+    {
+      "questionId": "q009",
+      "text": "How do you prefer to learn new business concepts?",
+      "type": "multiple-choice",
+      "options": [
+        {
+          "optionId": "a",
+          "text": "Online courses, books, and seeking mentors",
+          "personaSignals": {
+            "starting-out": 1.0,
+            "corporate": 0.3,
+            "startup": 0.4,
+            "serial-entrepreneur": 0.2,
+            "seasoned-veteran": 0.2
+          }
+        },
+        {
+          "optionId": "b",
+          "text": "Internal training programs and industry case studies",
+          "personaSignals": {
+            "starting-out": 0.4,
+            "corporate": 1.0,
+            "startup": 0.1,
+            "serial-entrepreneur": 0.2,
+            "seasoned-veteran": 0.3
+          }
+        },
+        {
+          "optionId": "c",
+          "text": "Direct customer feedback and rapid experimentation",
+          "personaSignals": {
+            "starting-out": 0.3,
+            "corporate": 0.1,
+            "startup": 1.0,
+            "serial-entrepreneur": 0.7,
+            "seasoned-veteran": 0.4
+          }
+        },
+        {
+          "optionId": "d",
+          "text": "Pattern matching from my portfolio of past experiences",
+          "personaSignals": {
+            "starting-out": 0.0,
+            "corporate": 0.2,
+            "startup": 0.2,
+            "serial-entrepreneur": 1.0,
+            "seasoned-veteran": 0.9
+          }
+        },
+        {
+          "optionId": "e",
+          "text": "Synthesis across disciplines and deep industry knowledge",
+          "personaSignals": {
+            "starting-out": 0.0,
+            "corporate": 0.3,
+            "startup": 0.1,
+            "serial-entrepreneur": 0.6,
+            "seasoned-veteran": 1.0
+          }
+        }
+      ],
+      "category": "problem-solving",
+      "weight": 1.0,
+      "active": true,
+      "createdAt": "2026-02-07T00:00:00Z"
+    },
+    {
+      "questionId": "q010",
+      "text": "What energizes you most about business?",
+      "type": "multiple-choice",
+      "options": [
+        {
+          "optionId": "a",
+          "text": "Mastering new skills and proving myself",
+          "personaSignals": {
+            "starting-out": 1.0,
+            "corporate": 0.3,
+            "startup": 0.4,
+            "serial-entrepreneur": 0.1,
+            "seasoned-veteran": 0.1
+          }
+        },
+        {
+          "optionId": "b",
+          "text": "Delivering results within a structured, well-resourced environment",
+          "personaSignals": {
+            "starting-out": 0.3,
+            "corporate": 1.0,
+            "startup": 0.1,
+            "serial-entrepreneur": 0.2,
+            "seasoned-veteran": 0.3
+          }
+        },
+        {
+          "optionId": "c",
+          "text": "Building something from zero to one",
+          "personaSignals": {
+            "starting-out": 0.4,
+            "corporate": 0.1,
+            "startup": 1.0,
+            "serial-entrepreneur": 0.7,
+            "seasoned-veteran": 0.3
+          }
+        },
+        {
+          "optionId": "d",
+          "text": "Spotting new opportunities and scaling them quickly",
+          "personaSignals": {
+            "starting-out": 0.1,
+            "corporate": 0.2,
+            "startup": 0.6,
+            "serial-entrepreneur": 1.0,
+            "seasoned-veteran": 0.6
+          }
+        },
+        {
+          "optionId": "e",
+          "text": "Guiding others, shaping industries, and creating lasting impact",
+          "personaSignals": {
+            "starting-out": 0.0,
+            "corporate": 0.3,
+            "startup": 0.1,
+            "serial-entrepreneur": 0.5,
+            "seasoned-veteran": 1.0
+          }
+        }
+      ],
+      "category": "goal-orientation",
+      "weight": 1.2,
+      "active": true,
+      "createdAt": "2026-02-07T00:00:00Z"
+    },
+    {
+      "questionId": "q011",
+      "text": "How do you handle failure or setbacks?",
+      "type": "multiple-choice",
+      "options": [
+        {
+          "optionId": "a",
+          "text": "It's discouraging; I seek support and guidance to recover",
+          "personaSignals": {
+            "starting-out": 0.9,
+            "corporate": 0.3,
+            "startup": 0.2,
+            "serial-entrepreneur": 0.0,
+            "seasoned-veteran": 0.1
+          }
+        },
+        {
+          "optionId": "b",
+          "text": "Analyze what went wrong and document lessons learned",
+          "personaSignals": {
+            "starting-out": 0.4,
+            "corporate": 0.9,
+            "startup": 0.5,
+            "serial-entrepreneur": 0.6,
+            "seasoned-veteran": 0.7
+          }
+        },
+        {
+          "optionId": "c",
+          "text": "Pivot quickly and try a different approach",
+          "personaSignals": {
+            "starting-out": 0.3,
+            "corporate": 0.2,
+            "startup": 1.0,
+            "serial-entrepreneur": 0.8,
+            "seasoned-veteran": 0.4
+          }
+        },
+        {
+          "optionId": "d",
+          "text": "Expected—it's part of the game; move on to the next bet",
+          "personaSignals": {
+            "starting-out": 0.1,
+            "corporate": 0.1,
+            "startup": 0.5,
+            "serial-entrepreneur": 1.0,
+            "seasoned-veteran": 0.8
+          }
+        }
+      ],
+      "category": "risk-tolerance",
+      "weight": 1.0,
+      "active": true,
+      "createdAt": "2026-02-07T00:00:00Z"
+    },
+    {
+      "questionId": "q012",
+      "text": "Your team structure preference is:",
+      "type": "multiple-choice",
+      "options": [
+        {
+          "optionId": "a",
+          "text": "Clear hierarchy with defined roles and mentorship",
+          "personaSignals": {
+            "starting-out": 0.9,
+            "corporate": 0.8,
+            "startup": 0.1,
+            "serial-entrepreneur": 0.2,
+            "seasoned-veteran": 0.3
+          }
+        },
+        {
+          "optionId": "b",
+          "text": "Matrix organization with cross-functional collaboration",
+          "personaSignals": {
+            "starting-out": 0.3,
+            "corporate": 1.0,
+            "startup": 0.2,
+            "serial-entrepreneur": 0.3,
+            "seasoned-veteran": 0.5
+          }
+        },
+        {
+          "optionId": "c",
+          "text": "Flat, agile team where everyone wears multiple hats",
+          "personaSignals": {
+            "starting-out": 0.4,
+            "corporate": 0.1,
+            "startup": 1.0,
+            "serial-entrepreneur": 0.6,
+            "seasoned-veteran": 0.3
+          }
+        },
+        {
+          "optionId": "d",
+          "text": "Network of advisors and specialists I can tap as needed",
+          "personaSignals": {
+            "starting-out": 0.1,
+            "corporate": 0.2,
+            "startup": 0.4,
+            "serial-entrepreneur": 1.0,
+            "seasoned-veteran": 0.8
+          }
+        }
+      ],
+      "category": "team-dynamics",
+      "weight": 1.0,
+      "active": true,
+      "createdAt": "2026-02-07T00:00:00Z"
+    },
+    {
+      "questionId": "q013",
+      "text": "How many years of business experience do you have?",
+      "type": "multiple-choice",
+      "options": [
+        {
+          "optionId": "a",
+          "text": "0-3 years",
+          "personaSignals": {
+            "starting-out": 1.0,
+            "corporate": 0.1,
+            "startup": 0.3,
+            "serial-entrepreneur": 0.0,
+            "seasoned-veteran": 0.0
+          }
+        },
+        {
+          "optionId": "b",
+          "text": "4-10 years",
+          "personaSignals": {
+            "starting-out": 0.3,
+            "corporate": 0.7,
+            "startup": 0.7,
+            "serial-entrepreneur": 0.3,
+            "seasoned-veteran": 0.2
+          }
+        },
+        {
+          "optionId": "c",
+          "text": "11-20 years",
+          "personaSignals": {
+            "starting-out": 0.0,
+            "corporate": 0.8,
+            "startup": 0.4,
+            "serial-entrepreneur": 0.8,
+            "seasoned-veteran": 0.7
+          }
+        },
+        {
+          "optionId": "d",
+          "text": "20+ years",
+          "personaSignals": {
+            "starting-out": 0.0,
+            "corporate": 0.5,
+            "startup": 0.1,
+            "serial-entrepreneur": 0.9,
+            "seasoned-veteran": 1.0
+          }
+        }
+      ],
+      "category": "career-stage",
+      "weight": 1.4,
+      "active": true,
+      "createdAt": "2026-02-07T00:00:00Z"
+    },
+    {
+      "questionId": "q014",
+      "text": "What's your typical planning horizon for business decisions?",
+      "type": "multiple-choice",
+      "options": [
+        {
+          "optionId": "a",
+          "text": "Week-to-week; focused on immediate tasks",
+          "personaSignals": {
+            "starting-out": 0.8,
+            "corporate": 0.1,
+            "startup": 0.6,
+            "serial-entrepreneur": 0.2,
+            "seasoned-veteran": 0.1
+          }
+        },
+        {
+          "optionId": "b",
+          "text": "Quarterly cycles aligned with company planning",
+          "personaSignals": {
+            "starting-out": 0.4,
+            "corporate": 1.0,
+            "startup": 0.3,
+            "serial-entrepreneur": 0.4,
+            "seasoned-veteran": 0.5
+          }
+        },
+        {
+          "optionId": "c",
+          "text": "12-18 months; balancing growth with runway",
+          "personaSignals": {
+            "starting-out": 0.2,
+            "corporate": 0.4,
+            "startup": 1.0,
+            "serial-entrepreneur": 0.7,
+            "seasoned-veteran": 0.5
+          }
+        },
+        {
+          "optionId": "d",
+          "text": "3-5 years; thinking strategically about portfolio and legacy",
+          "personaSignals": {
+            "starting-out": 0.0,
+            "corporate": 0.5,
+            "startup": 0.2,
+            "serial-entrepreneur": 0.8,
+            "seasoned-veteran": 1.0
+          }
+        }
+      ],
+      "category": "time-horizon",
+      "weight": 1.1,
+      "active": true,
+      "createdAt": "2026-02-07T00:00:00Z"
+    },
+    {
+      "questionId": "q015",
+      "text": "How do you measure personal success in business?",
+      "type": "multiple-choice",
+      "options": [
+        {
+          "optionId": "a",
+          "text": "Promotions, raises, and recognition from leadership",
+          "personaSignals": {
+            "starting-out": 0.9,
+            "corporate": 0.8,
+            "startup": 0.1,
+            "serial-entrepreneur": 0.1,
+            "seasoned-veteran": 0.1
+          }
+        },
+        {
+          "optionId": "b",
+          "text": "Hitting KPIs and advancing to senior leadership",
+          "personaSignals": {
+            "starting-out": 0.4,
+            "corporate": 1.0,
+            "startup": 0.2,
+            "serial-entrepreneur": 0.2,
+            "seasoned-veteran": 0.3
+          }
+        },
+        {
+          "optionId": "c",
+          "text": "Customer traction, revenue growth, and product-market fit",
+          "personaSignals": {
+            "starting-out": 0.2,
+            "corporate": 0.2,
+            "startup": 1.0,
+            "serial-entrepreneur": 0.7,
+            "seasoned-veteran": 0.4
+          }
+        },
+        {
+          "optionId": "d",
+          "text": "Multiple successful exits and portfolio returns",
+          "personaSignals": {
+            "starting-out": 0.0,
+            "corporate": 0.1,
+            "startup": 0.4,
+            "serial-entrepreneur": 1.0,
+            "seasoned-veteran": 0.6
+          }
+        },
+        {
+          "optionId": "e",
+          "text": "Industry influence, mentees' success, and lasting contributions",
+          "personaSignals": {
+            "starting-out": 0.0,
+            "corporate": 0.2,
+            "startup": 0.1,
+            "serial-entrepreneur": 0.5,
+            "seasoned-veteran": 1.0
+          }
+        }
+      ],
+      "category": "goal-orientation",
+      "weight": 1.3,
+      "active": true,
+      "createdAt": "2026-02-07T00:00:00Z"
+    },
+    {
+      "questionId": "q016",
+      "text": "What's your relationship with business processes and structure?",
+      "type": "multiple-choice",
+      "options": [
+        {
+          "optionId": "a",
+          "text": "I rely on them; they provide clarity and direction",
+          "personaSignals": {
+            "starting-out": 0.9,
+            "corporate": 0.8,
+            "startup": 0.1,
+            "serial-entrepreneur": 0.2,
+            "seasoned-veteran": 0.3
+          }
+        },
+        {
+          "optionId": "b",
+          "text": "Essential for scaling and consistency at enterprise level",
+          "personaSignals": {
+            "starting-out": 0.3,
+            "corporate": 1.0,
+            "startup": 0.2,
+            "serial-entrepreneur": 0.4,
+            "seasoned-veteran": 0.6
+          }
+        },
+        {
+          "optionId": "c",
+          "text": "Minimal viable process; avoid bureaucracy at all costs",
+          "personaSignals": {
+            "starting-out": 0.3,
+            "corporate": 0.1,
+            "startup": 1.0,
+            "serial-entrepreneur": 0.7,
+            "seasoned-veteran": 0.3
+          }
+        },
+        {
+          "optionId": "d",
+          "text": "I know when to use them and when to work around them",
+          "personaSignals": {
+            "starting-out": 0.1,
+            "corporate": 0.4,
+            "startup": 0.4,
+            "serial-entrepreneur": 0.9,
+            "seasoned-veteran": 1.0
+          }
+        }
+      ],
+      "category": "business-model",
+      "weight": 1.0,
+      "active": true,
+      "createdAt": "2026-02-07T00:00:00Z"
+    },
+    {
+      "questionId": "q017",
+      "text": "How do you approach hiring and building teams?",
+      "type": "multiple-choice",
+      "options": [
+        {
+          "optionId": "a",
+          "text": "Not involved yet; still learning from my managers",
+          "personaSignals": {
+            "starting-out": 1.0,
+            "corporate": 0.1,
+            "startup": 0.1,
+            "serial-entrepreneur": 0.0,
+            "seasoned-veteran": 0.0
+          }
+        },
+        {
+          "optionId": "b",
+          "text": "Follow structured processes with HR and multiple interview rounds",
+          "personaSignals": {
+            "starting-out": 0.3,
+            "corporate": 1.0,
+            "startup": 0.2,
+            "serial-entrepreneur": 0.3,
+            "seasoned-veteran": 0.4
+          }
+        },
+        {
+          "optionId": "c",
+          "text": "Hire generalists who are scrappy and mission-driven",
+          "personaSignals": {
+            "starting-out": 0.2,
+            "corporate": 0.1,
+            "startup": 1.0,
+            "serial-entrepreneur": 0.6,
+            "seasoned-veteran": 0.3
+          }
+        },
+        {
+          "optionId": "d",
+          "text": "Hire A-players from my network who can operate autonomously",
+          "personaSignals": {
+            "starting-out": 0.0,
+            "corporate": 0.2,
+            "startup": 0.4,
+            "serial-entrepreneur": 1.0,
+            "seasoned-veteran": 0.8
+          }
+        }
+      ],
+      "category": "team-dynamics",
+      "weight": 1.0,
+      "active": true,
+      "createdAt": "2026-02-07T00:00:00Z"
+    },
+    {
+      "questionId": "q018",
+      "text": "What role does mentorship play in your career?",
+      "type": "multiple-choice",
+      "options": [
+        {
+          "optionId": "a",
+          "text": "Critical—I actively seek mentors and guidance",
+          "personaSignals": {
+            "starting-out": 1.0,
+            "corporate": 0.4,
+            "startup": 0.5,
+            "serial-entrepreneur": 0.2,
+            "seasoned-veteran": 0.1
+          }
+        },
+        {
+          "optionId": "b",
+          "text": "Valuable—I have mentors within my organization",
+          "personaSignals": {
+            "starting-out": 0.6,
+            "corporate": 1.0,
+            "startup": 0.3,
+            "serial-entrepreneur": 0.3,
+            "seasoned-veteran": 0.3
+          }
+        },
+        {
+          "optionId": "c",
+          "text": "Peer-based—I learn from other founders and operators",
+          "personaSignals": {
+            "starting-out": 0.3,
+            "corporate": 0.2,
+            "startup": 1.0,
+            "serial-entrepreneur": 0.7,
+            "seasoned-veteran": 0.4
+          }
+        },
+        {
+          "optionId": "d",
+          "text": "I'm the mentor now—I guide others more than seek guidance",
+          "personaSignals": {
+            "starting-out": 0.0,
+            "corporate": 0.3,
+            "startup": 0.2,
+            "serial-entrepreneur": 0.8,
+            "seasoned-veteran": 1.0
+          }
+        }
+      ],
+      "category": "career-stage",
+      "weight": 1.0,
+      "active": true,
+      "createdAt": "2026-02-07T00:00:00Z"
+    },
+    {
+      "questionId": "q019",
+      "text": "How do you handle competing priorities?",
+      "type": "multiple-choice",
+      "options": [
+        {
+          "optionId": "a",
+          "text": "Ask my manager for clarity on what matters most",
+          "personaSignals": {
+            "starting-out": 1.0,
+            "corporate": 0.4,
+            "startup": 0.1,
+            "serial-entrepreneur": 0.0,
+            "seasoned-veteran": 0.1
+          }
+        },
+        {
+          "optionId": "b",
+          "text": "Align with OKRs and escalate conflicts through proper channels",
+          "personaSignals": {
+            "starting-out": 0.3,
+            "corporate": 1.0,
+            "startup": 0.2,
+            "serial-entrepreneur": 0.2,
+            "seasoned-veteran": 0.4
+          }
+        },
+        {
+          "optionId": "c",
+          "text": "Focus ruthlessly on what moves the core metrics",
+          "personaSignals": {
+            "starting-out": 0.3,
+            "corporate": 0.3,
+            "startup": 1.0,
+            "serial-entrepreneur": 0.8,
+            "seasoned-veteran": 0.6
+          }
+        },
+        {
+          "optionId": "d",
+          "text": "Delegate, cut non-essential work, and focus on leverage points",
+          "personaSignals": {
+            "starting-out": 0.1,
+            "corporate": 0.4,
+            "startup": 0.4,
+            "serial-entrepreneur": 1.0,
+            "seasoned-veteran": 0.9
+          }
+        }
+      ],
+      "category": "decision-making",
+      "weight": 1.0,
+      "active": true,
+      "createdAt": "2026-02-07T00:00:00Z"
+    },
+    {
+      "questionId": "q020",
+      "text": "What's your approach to financial management?",
+      "type": "multiple-choice",
+      "options": [
+        {
+          "optionId": "a",
+          "text": "Still learning—not involved in budgets yet",
+          "personaSignals": {
+            "starting-out": 1.0,
+            "corporate": 0.1,
+            "startup": 0.1,
+            "serial-entrepreneur": 0.0,
+            "seasoned-veteran": 0.0
+          }
+        },
+        {
+          "optionId": "b",
+          "text": "Manage departmental budgets within enterprise finance systems",
+          "personaSignals": {
+            "starting-out": 0.2,
+            "corporate": 1.0,
+            "startup": 0.1,
+            "serial-entrepreneur": 0.2,
+            "seasoned-veteran": 0.4
+          }
+        },
+        {
+          "optionId": "c",
+          "text": "Obsess over burn rate, runway, and unit economics",
+          "personaSignals": {
+            "starting-out": 0.2,
+            "corporate": 0.1,
+            "startup": 1.0,
+            "serial-entrepreneur": 0.7,
+            "seasoned-veteran": 0.3
+          }
+        },
+        {
+          "optionId": "d",
+          "text": "Portfolio-level view; optimize across multiple entities",
+          "personaSignals": {
+            "starting-out": 0.0,
+            "corporate": 0.2,
+            "startup": 0.2,
+            "serial-entrepreneur": 1.0,
+            "seasoned-veteran": 0.8
+          }
+        }
+      ],
+      "category": "business-model",
+      "weight": 1.1,
+      "active": true,
+      "createdAt": "2026-02-07T00:00:00Z"
+    },
+    {
+      "questionId": "q021",
+      "text": "How do you stay updated on industry trends?",
+      "type": "multiple-choice",
+      "options": [
+        {
+          "optionId": "a",
+          "text": "Industry blogs, podcasts, and LinkedIn",
+          "personaSignals": {
+            "starting-out": 0.9,
+            "corporate": 0.5,
+            "startup": 0.6,
+            "serial-entrepreneur": 0.3,
+            "seasoned-veteran": 0.3
+          }
+        },
+        {
+          "optionId": "b",
+          "text": "Internal briefings, conferences, and analyst reports",
+          "personaSignals": {
+            "starting-out": 0.3,
+            "corporate": 1.0,
+            "startup": 0.2,
+            "serial-entrepreneur": 0.4,
+            "seasoned-veteran": 0.6
+          }
+        },
+        {
+          "optionId": "c",
+          "text": "Direct customer conversations and market signals",
+          "personaSignals": {
+            "starting-out": 0.4,
+            "corporate": 0.3,
+            "startup": 1.0,
+            "serial-entrepreneur": 0.8,
+            "seasoned-veteran": 0.5
+          }
+        },
+        {
+          "optionId": "d",
+          "text": "Private networks, deal flow, and board discussions",
+          "personaSignals": {
+            "starting-out": 0.0,
+            "corporate": 0.2,
+            "startup": 0.2,
+            "serial-entrepreneur": 0.9,
+            "seasoned-veteran": 1.0
+          }
+        }
+      ],
+      "category": "problem-solving",
+      "weight": 0.9,
+      "active": true,
+      "createdAt": "2026-02-07T00:00:00Z"
+    },
+    {
+      "questionId": "q022",
+      "text": "What's your biggest source of business anxiety?",
+      "type": "multiple-choice",
+      "options": [
+        {
+          "optionId": "a",
+          "text": "Making mistakes or not meeting expectations",
+          "personaSignals": {
+            "starting-out": 1.0,
+            "corporate": 0.4,
+            "startup": 0.3,
+            "serial-entrepreneur": 0.1,
+            "seasoned-veteran": 0.1
+          }
+        },
+        {
+          "optionId": "b",
+          "text": "Organizational changes, politics, or losing relevance",
+          "personaSignals": {
+            "starting-out": 0.2,
+            "corporate": 1.0,
+            "startup": 0.1,
+            "serial-entrepreneur": 0.2,
+            "seasoned-veteran": 0.3
+          }
+        },
+        {
+          "optionId": "c",
+          "text": "Running out of money before achieving product-market fit",
+          "personaSignals": {
+            "starting-out": 0.1,
+            "corporate": 0.0,
+            "startup": 1.0,
+            "serial-entrepreneur": 0.4,
+            "seasoned-veteran": 0.1
+          }
+        },
+        {
+          "optionId": "d",
+          "text": "Missing the next big opportunity or backing the wrong horse",
+          "personaSignals": {
+            "starting-out": 0.0,
+            "corporate": 0.1,
+            "startup": 0.3,
+            "serial-entrepreneur": 1.0,
+            "seasoned-veteran": 0.6
+          }
+        },
+        {
+          "optionId": "e",
+          "text": "Not much—I've seen most scenarios and know I'll adapt",
+          "personaSignals": {
+            "starting-out": 0.0,
+            "corporate": 0.2,
+            "startup": 0.2,
+            "serial-entrepreneur": 0.6,
+            "seasoned-veteran": 1.0
+          }
+        }
+      ],
+      "category": "risk-tolerance",
+      "weight": 1.0,
+      "active": true,
+      "createdAt": "2026-02-07T00:00:00Z"
+    },
+    {
+      "questionId": "q023",
+      "text": "How many businesses or major projects have you led?",
+      "type": "multiple-choice",
+      "options": [
+        {
+          "optionId": "a",
+          "text": "None yet—I contribute to projects led by others",
+          "personaSignals": {
+            "starting-out": 1.0,
+            "corporate": 0.3,
+            "startup": 0.1,
+            "serial-entrepreneur": 0.0,
+            "seasoned-veteran": 0.0
+          }
+        },
+        {
+          "optionId": "b",
+          "text": "Led a few projects within my organization",
+          "personaSignals": {
+            "starting-out": 0.4,
+            "corporate": 0.9,
+            "startup": 0.3,
+            "serial-entrepreneur": 0.1,
+            "seasoned-veteran": 0.2
+          }
+        },
+        {
+          "optionId": "c",
+          "text": "This is my first business or major independent venture",
+          "personaSignals": {
+            "starting-out": 0.2,
+            "corporate": 0.1,
+            "startup": 1.0,
+            "serial-entrepreneur": 0.0,
+            "seasoned-veteran": 0.0
+          }
+        },
+        {
+          "optionId": "d",
+          "text": "Started or led 2-5 businesses or major initiatives",
+          "personaSignals": {
+            "starting-out": 0.0,
+            "corporate": 0.3,
+            "startup": 0.3,
+            "serial-entrepreneur": 1.0,
+            "seasoned-veteran": 0.6
+          }
+        },
+        {
+          "optionId": "e",
+          "text": "5+ businesses, projects, or board/advisory roles",
+          "personaSignals": {
+            "starting-out": 0.0,
+            "corporate": 0.2,
+            "startup": 0.0,
+            "serial-entrepreneur": 0.8,
+            "seasoned-veteran": 1.0
+          }
+        }
+      ],
+      "category": "career-stage",
+      "weight": 1.5,
+      "active": true,
+      "createdAt": "2026-02-07T00:00:00Z"
+    },
+    {
+      "questionId": "q024",
+      "text": "What's your relationship with technology and tools?",
+      "type": "multiple-choice",
+      "options": [
+        {
+          "optionId": "a",
+          "text": "Learning what's available and how to use enterprise tools",
+          "personaSignals": {
+            "starting-out": 1.0,
+            "corporate": 0.4,
+            "startup": 0.3,
+            "serial-entrepreneur": 0.1,
+            "seasoned-veteran": 0.2
+          }
+        },
+        {
+          "optionId": "b",
+          "text": "Proficient with our enterprise stack (Salesforce, SAP, etc.)",
+          "personaSignals": {
+            "starting-out": 0.3,
+            "corporate": 1.0,
+            "startup": 0.1,
+            "serial-entrepreneur": 0.2,
+            "seasoned-veteran": 0.4
+          }
+        },
+        {
+          "optionId": "c",
+          "text": "Use lean, modern tools—Notion, Stripe, AWS, etc.",
+          "personaSignals": {
+            "starting-out": 0.4,
+            "corporate": 0.2,
+            "startup": 1.0,
+            "serial-entrepreneur": 0.7,
+            "seasoned-veteran": 0.3
+          }
+        },
+        {
+          "optionId": "d",
+          "text": "Tool-agnostic; I know what works and adapt quickly",
+          "personaSignals": {
+            "starting-out": 0.1,
+            "corporate": 0.3,
+            "startup": 0.4,
+            "serial-entrepreneur": 0.9,
+            "seasoned-veteran": 1.0
+          }
+        }
+      ],
+      "category": "business-model",
+      "weight": 0.8,
+      "active": true,
+      "createdAt": "2026-02-07T00:00:00Z"
+    },
+    {
+      "questionId": "q025",
+      "text": "How do you define a successful quarter?",
+      "type": "multiple-choice",
+      "options": [
+        {
+          "optionId": "a",
+          "text": "Completed my assigned tasks and got positive feedback",
+          "personaSignals": {
+            "starting-out": 1.0,
+            "corporate": 0.4,
+            "startup": 0.2,
+            "serial-entrepreneur": 0.1,
+            "seasoned-veteran": 0.1
+          }
+        },
+        {
+          "optionId": "b",
+          "text": "Hit team OKRs and contributed to business unit goals",
+          "personaSignals": {
+            "starting-out": 0.4,
+            "corporate": 1.0,
+            "startup": 0.3,
+            "serial-entrepreneur": 0.3,
+            "seasoned-veteran": 0.4
+          }
+        },
+        {
+          "optionId": "c",
+          "text": "Grew revenue/users and improved key product metrics",
+          "personaSignals": {
+            "starting-out": 0.2,
+            "corporate": 0.3,
+            "startup": 1.0,
+            "serial-entrepreneur": 0.7,
+            "seasoned-veteran": 0.4
+          }
+        },
+        {
+          "optionId": "d",
+          "text": "Advanced multiple ventures and capitalized on new opportunities",
+          "personaSignals": {
+            "starting-out": 0.0,
+            "corporate": 0.1,
+            "startup": 0.3,
+            "serial-entrepreneur": 1.0,
+            "seasoned-veteran": 0.7
+          }
+        },
+        {
+          "optionId": "e",
+          "text": "Made strategic moves that compound over years, not quarters",
+          "personaSignals": {
+            "starting-out": 0.0,
+            "corporate": 0.3,
+            "startup": 0.2,
+            "serial-entrepreneur": 0.6,
+            "seasoned-veteran": 1.0
+          }
+        }
+      ],
+      "category": "goal-orientation",
+      "weight": 1.0,
+      "active": true,
+      "createdAt": "2026-02-07T00:00:00Z"
+    },
+    {
+      "questionId": "q026",
+      "text": "How do you approach networking?",
+      "type": "multiple-choice",
+      "options": [
+        {
+          "optionId": "a",
+          "text": "Attending events and reaching out to people I admire",
+          "personaSignals": {
+            "starting-out": 1.0,
+            "corporate": 0.3,
+            "startup": 0.4,
+            "serial-entrepreneur": 0.2,
+            "seasoned-veteran": 0.1
+          }
+        },
+        {
+          "optionId": "b",
+          "text": "Strategic within my company and industry associations",
+          "personaSignals": {
+            "starting-out": 0.3,
+            "corporate": 1.0,
+            "startup": 0.2,
+            "serial-entrepreneur": 0.3,
+            "seasoned-veteran": 0.4
+          }
+        },
+        {
+          "optionId": "c",
+          "text": "Focused on founders, investors, and startup ecosystem",
+          "personaSignals": {
+            "starting-out": 0.2,
+            "corporate": 0.1,
+            "startup": 1.0,
+            "serial-entrepreneur": 0.8,
+            "seasoned-veteran": 0.3
+          }
+        },
+        {
+          "optionId": "d",
+          "text": "Mostly inbound now; people seek me out for advice or deals",
+          "personaSignals": {
+            "starting-out": 0.0,
+            "corporate": 0.2,
+            "startup": 0.2,
+            "serial-entrepreneur": 0.9,
+            "seasoned-veteran": 1.0
+          }
+        }
+      ],
+      "category": "team-dynamics",
+      "weight": 0.9,
+      "active": true,
+      "createdAt": "2026-02-07T00:00:00Z"
+    },
+    {
+      "questionId": "q027",
+      "text": "What drives your business decisions most?",
+      "type": "multiple-choice",
+      "options": [
+        {
+          "optionId": "a",
+          "text": "Following best practices and guidance from leaders",
+          "personaSignals": {
+            "starting-out": 1.0,
+            "corporate": 0.5,
+            "startup": 0.1,
+            "serial-entrepreneur": 0.1,
+            "seasoned-veteran": 0.2
+          }
+        },
+        {
+          "optionId": "b",
+          "text": "Data, frameworks, and alignment with company strategy",
+          "personaSignals": {
+            "starting-out": 0.4,
+            "corporate": 1.0,
+            "startup": 0.4,
+            "serial-entrepreneur": 0.5,
+            "seasoned-veteran": 0.6
+          }
+        },
+        {
+          "optionId": "c",
+          "text": "Customer feedback and market validation",
+          "personaSignals": {
+            "starting-out": 0.3,
+            "corporate": 0.2,
+            "startup": 1.0,
+            "serial-entrepreneur": 0.7,
+            "seasoned-veteran": 0.4
+          }
+        },
+        {
+          "optionId": "d",
+          "text": "Intuition built from pattern recognition across ventures",
+          "personaSignals": {
+            "starting-out": 0.0,
+            "corporate": 0.2,
+            "startup": 0.3,
+            "serial-entrepreneur": 1.0,
+            "seasoned-veteran": 0.9
+          }
+        }
+      ],
+      "category": "decision-making",
+      "weight": 1.2,
+      "active": true,
+      "createdAt": "2026-02-07T00:00:00Z"
+    },
+    {
+      "questionId": "q028",
+      "text": "How do you handle work-life balance?",
+      "type": "multiple-choice",
+      "options": [
+        {
+          "optionId": "a",
+          "text": "Working hard to prove myself; balance will come later",
+          "personaSignals": {
+            "starting-out": 0.9,
+            "corporate": 0.3,
+            "startup": 0.6,
+            "serial-entrepreneur": 0.3,
+            "seasoned-veteran": 0.1
+          }
+        },
+        {
+          "optionId": "b",
+          "text": "Strive for boundaries; leverage company benefits and PTO",
+          "personaSignals": {
+            "starting-out": 0.5,
+            "corporate": 1.0,
+            "startup": 0.1,
+            "serial-entrepreneur": 0.2,
+            "seasoned-veteran": 0.3
+          }
+        },
+        {
+          "optionId": "c",
+          "text": "Work-life blend; always on but passionate about the mission",
+          "personaSignals": {
+            "starting-out": 0.4,
+            "corporate": 0.1,
+            "startup": 1.0,
+            "serial-entrepreneur": 0.7,
+            "seasoned-veteran": 0.3
+          }
+        },
+        {
+          "optionId": "d",
+          "text": "I've earned flexibility; work smarter and delegate more",
+          "personaSignals": {
+            "starting-out": 0.0,
+            "corporate": 0.3,
+            "startup": 0.2,
+            "serial-entrepreneur": 0.8,
+            "seasoned-veteran": 1.0
+          }
+        }
+      ],
+      "category": "goal-orientation",
+      "weight": 0.8,
+      "active": true,
+      "createdAt": "2026-02-07T00:00:00Z"
+    },
+    {
+      "questionId": "q029",
+      "text": "What's your approach to continuous learning?",
+      "type": "multiple-choice",
+      "options": [
+        {
+          "optionId": "a",
+          "text": "Actively taking courses, reading books, seeking certifications",
+          "personaSignals": {
+            "starting-out": 1.0,
+            "corporate": 0.5,
+            "startup": 0.4,
+            "serial-entrepreneur": 0.2,
+            "seasoned-veteran": 0.3
+          }
+        },
+        {
+          "optionId": "b",
+          "text": "Company-sponsored training and leadership development programs",
+          "personaSignals": {
+            "starting-out": 0.4,
+            "corporate": 1.0,
+            "startup": 0.1,
+            "serial-entrepreneur": 0.2,
+            "seasoned-veteran": 0.3
+          }
+        },
+        {
+          "optionId": "c",
+          "text": "Learning by doing; customer feedback is my curriculum",
+          "personaSignals": {
+            "starting-out": 0.3,
+            "corporate": 0.1,
+            "startup": 1.0,
+            "serial-entrepreneur": 0.7,
+            "seasoned-veteran": 0.4
+          }
+        },
+        {
+          "optionId": "d",
+          "text": "Curated learning from peer networks and cross-industry insights",
+          "personaSignals": {
+            "starting-out": 0.1,
+            "corporate": 0.3,
+            "startup": 0.3,
+            "serial-entrepreneur": 0.9,
+            "seasoned-veteran": 1.0
+          }
+        }
+      ],
+      "category": "problem-solving",
+      "weight": 0.9,
+      "active": true,
+      "createdAt": "2026-02-07T00:00:00Z"
+    },
+    {
+      "questionId": "q030",
+      "text": "How do you think about company culture?",
+      "type": "multiple-choice",
+      "options": [
+        {
+          "optionId": "a",
+          "text": "Trying to understand and fit into the existing culture",
+          "personaSignals": {
+            "starting-out": 1.0,
+            "corporate": 0.5,
+            "startup": 0.2,
+            "serial-entrepreneur": 0.1,
+            "seasoned-veteran": 0.1
+          }
+        },
+        {
+          "optionId": "b",
+          "text": "Important for engagement; I work within established norms",
+          "personaSignals": {
+            "starting-out": 0.4,
+            "corporate": 1.0,
+            "startup": 0.2,
+            "serial-entrepreneur": 0.2,
+            "seasoned-veteran": 0.4
+          }
+        },
+        {
+          "optionId": "c",
+          "text": "We're building it from scratch—culture is our competitive advantage",
+          "personaSignals": {
+            "starting-out": 0.2,
+            "corporate": 0.1,
+            "startup": 1.0,
+            "serial-entrepreneur": 0.6,
+            "seasoned-veteran": 0.3
+          }
+        },
+        {
+          "optionId": "d",
+          "text": "Culture is leadership; I set the tone across multiple organizations",
+          "personaSignals": {
+            "starting-out": 0.0,
+            "corporate": 0.2,
+            "startup": 0.3,
+            "serial-entrepreneur": 0.9,
+            "seasoned-veteran": 1.0
+          }
+        }
+      ],
+      "category": "business-model",
+      "weight": 0.9,
+      "active": true,
+      "createdAt": "2026-02-07T00:00:00Z"
+    }
+  ]
+}

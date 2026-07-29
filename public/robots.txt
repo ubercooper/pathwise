@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Allow: /assessment
+Disallow: /design
+Disallow: /api/

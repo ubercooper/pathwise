@@ -1,0 +1,459 @@
+{
+  "courseId": "confidence-foundations",
+  "version": 2,
+  "title": "Confidence Foundations",
+  "description": "A practical course built on the five principles of the Confidence Framework: Clarity, Context, Actionability, Balance, and Confidence. Learn to apply each principle to how you communicate and show up at work.",
+  "targetPersonas": ["starting-out", "corporate", "emerging-leader", "high-performer", "seasoned-veteran", "general"],
+  "estimatedDaysToComplete": 6,
+  "badgeIcon": "🦊",
+  "allowFreeNavigation": false,
+  "modules": [
+    {
+      "moduleId": "mod-001",
+      "order": 1,
+      "title": "The Five Principles",
+      "topic": "Foundations",
+      "description": "An introduction to the Confidence Framework and the five principles that underpin confident, credible communication.",
+      "estimatedMinutes": 3,
+      "content": [
+        {
+          "type": "text",
+          "body": "Confidence at work is not about how loud you are or how certain you appear. It is about the **quality of how you communicate** — and that can be learned, practised, and improved.\n\nThe Confidence Framework is built on five principles. Each one is a skill. Together, they describe what it looks like when someone communicates in a way that earns trust, gets things done, and holds up under pressure."
+        },
+        {
+          "type": "keypoint",
+          "body": "The five principles: **Clarity**, **Context**, **Actionability**, **Balance**, **Confidence**. Each is a practice, not a trait."
+        },
+        {
+          "type": "text",
+          "body": "Here is what each principle means in practice:\n\n**Clarity** — You say what you mean, directly. The main point is never buried.\n\n**Context** — You consider the situation before you speak or act. Who is the audience? What do they already know? What do they need?\n\n**Actionability** — You move from insight to action. Your contributions lead somewhere concrete — a decision, a next step, a clear recommendation.\n\n**Balance** — You can hold multiple perspectives at once. You acknowledge what's uncertain without losing your position.\n\n**Confidence** — You help the people around you feel informed and capable. Your communication builds, not diminishes."
+        },
+        {
+          "type": "keypoint",
+          "body": "These five principles apply whether you're writing an email, giving feedback, presenting to a room, or having a difficult conversation."
+        }
+      ],
+      "personaVariants": {
+        "starting-out": {
+          "introContext": "Early in your career, having a clear framework for communication gives you a head start that experience alone takes years to build."
+        },
+        "corporate": {
+          "introContext": "In large organisations, the people who get heard aren't always the most senior — they're the ones who communicate most clearly against each of these five dimensions."
+        },
+        "emerging-leader": {
+          "introContext": "As a new leader, how you communicate defines how your team experiences your leadership. This framework gives you a deliberate foundation to build from."
+        },
+        "high-performer": {
+          "introContext": "High performers often have strong instincts on one or two of these principles. This module helps you see the full picture — and identify where the gaps are."
+        }
+      },
+      "questions": [
+        {
+          "questionId": "q-mod001-1",
+          "text": "Which of the following best describes the Confidence Framework?",
+          "options": [
+            { "optionId": "a", "text": "A set of personality traits that naturally confident people possess", "correct": false },
+            { "optionId": "b", "text": "Five communication principles that can be deliberately practised", "correct": true },
+            { "optionId": "c", "text": "A method for avoiding difficult conversations at work", "correct": false },
+            { "optionId": "d", "text": "A leadership model for senior managers", "correct": false }
+          ],
+          "explanation": "The Confidence Framework describes five learnable communication skills — Clarity, Context, Actionability, Balance, and Confidence. These are practices, not traits, which means they can be built deliberately."
+        },
+        {
+          "questionId": "q-mod001-2",
+          "text": "What does the principle of 'Actionability' mean in this framework?",
+          "options": [
+            { "optionId": "a", "text": "Moving quickly and decisively in every situation", "correct": false },
+            { "optionId": "b", "text": "Moving from insight to concrete next steps or recommendations", "correct": true },
+            { "optionId": "c", "text": "Taking on more tasks and responsibilities than others", "correct": false },
+            { "optionId": "d", "text": "Acting before thinking to avoid overthinking", "correct": false }
+          ],
+          "explanation": "Actionability means your contributions lead somewhere — a decision, a clear recommendation, a next step. It's the difference between an interesting observation and a useful one."
+        },
+        {
+          "questionId": "q-mod001-3",
+          "text": "According to the module, what does the 'Confidence' principle focus on?",
+          "options": [
+            { "optionId": "a", "text": "Projecting certainty so others trust your judgement", "correct": false },
+            { "optionId": "b", "text": "Never showing doubt or hesitation in front of others", "correct": false },
+            { "optionId": "c", "text": "Helping the people around you feel informed and capable", "correct": true },
+            { "optionId": "d", "text": "Speaking louder and with more authority than others", "correct": false }
+          ],
+          "explanation": "The Confidence principle is outward-facing: it's about the effect your communication has on others. Confident communication builds up — it doesn't diminish or confuse."
+        }
+      ]
+    },
+    {
+      "moduleId": "mod-002",
+      "order": 2,
+      "title": "Clarity — Say What You Mean",
+      "topic": "Communication",
+      "description": "Why vagueness erodes credibility and how to make your point directly, without burying the lead.",
+      "estimatedMinutes": 3,
+      "content": [
+        {
+          "type": "text",
+          "body": "Clarity is the first principle — and the most foundational. Without it, none of the others matter.\n\nThe most common clarity failure at work isn't lying or confusion. It's **burying the point**. People talk around what they mean, soften their message until it disappears, or front-load so much context that the actual conclusion never lands.\n\nThe antidote is simple: **lead with your main point**, then support it."
+        },
+        {
+          "type": "keypoint",
+          "body": "Give the direct answer first. Context and reasoning come after — not before."
+        },
+        {
+          "type": "text",
+          "body": "**What clear communication looks like in practice:**\n\nInstead of: *'Well, there are a few things to consider here, and I think on balance, depending on the situation, it might be worth thinking about whether...'*\n\nTry: *'My recommendation is X. Here's why.'*\n\nThis structure — answer first, reasoning second — respects the other person's time and attention. It also signals confidence. Vague, hedged communication signals the opposite.\n\n**Three clarity habits:**\n1. Before you speak or write, identify your single main point\n2. Say that point in the first sentence\n3. Use specific language — not 'soon' but 'by Friday', not 'quite good' but 'above target'"
+        },
+        {
+          "type": "keypoint",
+          "body": "Specific is credible. Vague is forgettable. Replace hedging language with precise, direct statements."
+        }
+      ],
+      "personaVariants": {
+        "starting-out": {
+          "introContext": "Early-career professionals often over-qualify their contributions out of caution. This module will help you say what you mean with confidence — not overconfidence."
+        },
+        "corporate": {
+          "introContext": "Clarity is a competitive advantage in large organisations, where most communication is diluted by committee. Being the person who gets to the point fast earns disproportionate credibility."
+        },
+        "high-performer": {
+          "introContext": "High performers sometimes hedge to manage expectations or avoid being wrong. This module distinguishes between appropriate nuance and self-defeating vagueness."
+        }
+      },
+      "questions": [
+        {
+          "questionId": "q-mod002-1",
+          "text": "According to the module, what is the most common clarity failure at work?",
+          "options": [
+            { "optionId": "a", "text": "Using too much jargon that colleagues don't understand", "correct": false },
+            { "optionId": "b", "text": "Being dishonest or withholding important information", "correct": false },
+            { "optionId": "c", "text": "Burying the main point under too much context or hedging", "correct": true },
+            { "optionId": "d", "text": "Speaking too quickly for others to follow", "correct": false }
+          ],
+          "explanation": "The module identifies 'burying the point' as the primary clarity problem. People soften, qualify, and front-load their messages until the actual conclusion becomes hard to find."
+        },
+        {
+          "questionId": "q-mod002-2",
+          "text": "What structure does the module recommend for clear communication?",
+          "options": [
+            { "optionId": "a", "text": "Explain all context first, then give your answer", "correct": false },
+            { "optionId": "b", "text": "Give your answer first, then supporting reasoning", "correct": true },
+            { "optionId": "c", "text": "Present multiple options before recommending one", "correct": false },
+            { "optionId": "d", "text": "Ask a question before making any statement", "correct": false }
+          ],
+          "explanation": "The direct structure — answer first, reasoning second — respects attention, signals confidence, and is easier to act on. Leading with context buries the point the other person most needs to hear."
+        },
+        {
+          "questionId": "q-mod002-3",
+          "text": "The module says 'specific is credible.' Which of these is the clearest, most specific version of a statement?",
+          "options": [
+            { "optionId": "a", "text": "We need to improve our response times fairly soon", "correct": false },
+            { "optionId": "b", "text": "Response times should be addressed at some point this quarter", "correct": false },
+            { "optionId": "c", "text": "We need to reduce response times to under 4 hours by 30 June", "correct": true },
+            { "optionId": "d", "text": "Response times are a significant concern that needs attention", "correct": false }
+          ],
+          "explanation": "Specific language — a concrete target and a deadline — is both clearer and more credible. Vague language like 'fairly soon' or 'at some point' leaves interpretation open and signals uncertainty."
+        }
+      ]
+    },
+    {
+      "moduleId": "mod-003",
+      "order": 3,
+      "title": "Context — Read the Room",
+      "topic": "Situational Awareness",
+      "description": "How to read any professional situation and tailor your communication so it actually lands.",
+      "estimatedMinutes": 3,
+      "content": [
+        {
+          "type": "text",
+          "body": "The same words can land completely differently depending on the situation. A direct challenge that earns respect in one meeting will damage a relationship in another. A detailed explanation that's perfect for a newcomer will frustrate an expert who just wants the bottom line.\n\n**Context** is the principle that says: before you communicate, understand the room.\n\nThis isn't about being strategic or calculating. It's about the basic respect of understanding who you're talking to and what they actually need."
+        },
+        {
+          "type": "keypoint",
+          "body": "Before any significant communication, ask: Who is this for? What do they already know? What do they need from me right now?"
+        },
+        {
+          "type": "text",
+          "body": "**Three dimensions of context to consider:**\n\n**1. Audience knowledge**\nWhat does the other person already know about this topic? This determines how much background you give and how technical you can be.\n\n**2. Their goal in this moment**\nAre they making a decision? Looking for reassurance? Trying to diagnose a problem? The same information lands differently depending on what they're trying to do.\n\n**3. The organisational context**\nWhat are the pressures, politics, and priorities in play? A recommendation that ignores budget constraints or team dynamics is technically correct but practically useless.\n\nContext doesn't mean endless analysis. It means a deliberate five-second check before you open your mouth or hit send."
+        },
+        {
+          "type": "keypoint",
+          "body": "Context-free communication isn't neutral — it reads as careless. Showing you understand the situation builds trust before you've said a word."
+        }
+      ],
+      "personaVariants": {
+        "starting-out": {
+          "introContext": "Reading context is one of the skills that gets called 'business acumen' — but it's learnable. This module breaks down exactly what to look for."
+        },
+        "corporate": {
+          "introContext": "Large organisations have complex stakeholder dynamics. The ability to read context — who needs what, and when — is often what separates effective professionals from technically skilled ones."
+        },
+        "emerging-leader": {
+          "introContext": "As a new leader, you're now managing different stakeholders with competing needs. Context awareness lets you adapt without appearing inconsistent."
+        },
+        "high-performer": {
+          "introContext": "High performers sometimes assume others share their context or urgency. This module focuses on the discipline of checking before assuming."
+        }
+      },
+      "questions": [
+        {
+          "questionId": "q-mod003-1",
+          "text": "What does the module mean by 'context' as a communication principle?",
+          "options": [
+            { "optionId": "a", "text": "Providing detailed background information before making a point", "correct": false },
+            { "optionId": "b", "text": "Understanding the audience, their needs, and the situation before you communicate", "correct": true },
+            { "optionId": "c", "text": "Being aware of office politics and managing relationships carefully", "correct": false },
+            { "optionId": "d", "text": "Giving more context when you're uncertain about your answer", "correct": false }
+          ],
+          "explanation": "Context is about reading the room before you communicate — understanding who you're talking to, what they already know, and what they need right now. It's a form of respect and preparation, not political awareness."
+        },
+        {
+          "questionId": "q-mod003-2",
+          "text": "According to the module, which of these questions helps you understand your audience's context?",
+          "options": [
+            { "optionId": "a", "text": "How much time do I have to prepare for this conversation?", "correct": false },
+            { "optionId": "b", "text": "What is the most impressive way to present this information?", "correct": false },
+            { "optionId": "c", "text": "What is their goal in this moment — deciding, diagnosing, or seeking reassurance?", "correct": true },
+            { "optionId": "d", "text": "What is my main point and how quickly can I get to it?", "correct": false }
+          ],
+          "explanation": "Understanding what the other person is trying to do — make a decision, solve a problem, seek reassurance — allows you to tailor exactly what you give them. The same information serves different purposes depending on their goal."
+        },
+        {
+          "questionId": "q-mod003-3",
+          "text": "The module says 'context-free communication reads as careless.' What does this mean?",
+          "options": [
+            { "optionId": "a", "text": "Always include background information so your communication is complete", "correct": false },
+            { "optionId": "b", "text": "Communication that ignores the situation signals a lack of attention and erodes trust", "correct": true },
+            { "optionId": "c", "text": "Informal communication styles are perceived as unprofessional", "correct": false },
+            { "optionId": "d", "text": "You should always reference business priorities when communicating", "correct": false }
+          ],
+          "explanation": "When your communication ignores relevant context — budget realities, team dynamics, what the person already knows — it reads as sloppy or self-centred. Showing awareness of the situation signals that you're paying attention."
+        }
+      ]
+    },
+    {
+      "moduleId": "mod-004",
+      "order": 4,
+      "title": "Actionability — From Insight to Outcome",
+      "topic": "Effectiveness",
+      "description": "How to make your contributions concrete and useful — not just interesting.",
+      "estimatedMinutes": 3,
+      "content": [
+        {
+          "type": "text",
+          "body": "Insight without action is just commentary. And in most workplaces, commentary that doesn't lead anywhere is quickly forgotten — or, worse, associated with the person who gave it.\n\n**Actionability** is the principle that closes the loop between what you know and what happens next. It means that when you contribute something — an idea, a recommendation, a piece of feedback — you also specify what to do with it."
+        },
+        {
+          "type": "keypoint",
+          "body": "Every contribution should answer the implicit question: 'And so, what should we do?' If you can't answer that, keep thinking."
+        },
+        {
+          "type": "text",
+          "body": "**What makes a contribution actionable:**\n\n**1. A concrete recommendation, not just an observation**\nNot: *'Customer satisfaction scores are down.'*\nBut: *'Customer satisfaction is down 12%. I recommend we address response time as the first priority — that's the factor most correlated with low scores in the data.'*\n\n**2. A clear next step**\nEvery recommendation should include who does what by when. Even a rough outline: *'I can draft a proposal by Thursday if you want to review it Friday.'*\n\n**3. An explicit close**\nEnd with a clear question or request that moves things forward: *'Are you able to approve this?' 'Can I proceed?' 'What's your view?'*\n\nActionability isn't about being bossy or taking over. It's about respecting the time of everyone involved — including your own."
+        },
+        {
+          "type": "keypoint",
+          "body": "Actionable communication earns trust over time. People learn they can rely on you to move things forward, not just add to the conversation."
+        }
+      ],
+      "personaVariants": {
+        "starting-out": {
+          "introContext": "Early-career professionals are often told to 'be more strategic.' This usually means being more actionable. This module shows you exactly how."
+        },
+        "corporate": {
+          "introContext": "In meetings-heavy organisations, actionability is what separates those who create momentum from those who add to the noise. This module gives you the practical structure."
+        },
+        "high-performer": {
+          "introContext": "High performers often have strong analytical instincts but under-invest in the close — the explicit ask or recommendation that moves things forward. This module addresses that gap."
+        },
+        "emerging-leader": {
+          "introContext": "As a leader, your team takes cues from how you close conversations. Actionable communication models the behaviour you want to see from them."
+        }
+      },
+      "questions": [
+        {
+          "questionId": "q-mod004-1",
+          "text": "According to the module, what is the difference between an observation and an actionable contribution?",
+          "options": [
+            { "optionId": "a", "text": "An actionable contribution is longer and includes more data", "correct": false },
+            { "optionId": "b", "text": "An actionable contribution includes a concrete recommendation and a next step", "correct": true },
+            { "optionId": "c", "text": "An observation is negative; an actionable contribution is positive", "correct": false },
+            { "optionId": "d", "text": "An actionable contribution avoids opinion and sticks to facts", "correct": false }
+          ],
+          "explanation": "The module distinguishes between simply noting a fact (observation) and recommending what to do about it (actionable). The latter includes a specific recommendation and, ideally, a proposed next step — who does what, by when."
+        },
+        {
+          "questionId": "q-mod004-2",
+          "text": "What does the module mean by 'an explicit close'?",
+          "options": [
+            { "optionId": "a", "text": "Ending a meeting with a formal sign-off", "correct": false },
+            { "optionId": "b", "text": "A clear question or request at the end of your contribution that moves things forward", "correct": true },
+            { "optionId": "c", "text": "Summarising what was discussed at the end of a conversation", "correct": false },
+            { "optionId": "d", "text": "Closing a project or initiative formally when it ends", "correct": false }
+          ],
+          "explanation": "An explicit close is the question or request that ends your contribution — 'Are you able to approve this?' or 'Can I proceed?' — that makes clear what decision or action is needed. Without it, contributions drift."
+        },
+        {
+          "questionId": "q-mod004-3",
+          "text": "The module says 'insight without action is just commentary.' What does this mean?",
+          "options": [
+            { "optionId": "a", "text": "You should only speak when you have a fully worked solution ready", "correct": false },
+            { "optionId": "b", "text": "Contributions that don't lead anywhere useful are quickly forgotten", "correct": true },
+            { "optionId": "c", "text": "Analytical thinking is less valued than decisive action in most workplaces", "correct": false },
+            { "optionId": "d", "text": "Commenting on problems without being asked is unprofessional", "correct": false }
+          ],
+          "explanation": "The point isn't that you can't raise problems — it's that problems raised without a direction forward don't create momentum. The combination of insight plus next step is what earns credibility."
+        }
+      ]
+    },
+    {
+      "moduleId": "mod-005",
+      "order": 5,
+      "title": "Balance — Multiple Perspectives, One Position",
+      "topic": "Credibility",
+      "description": "How to acknowledge complexity and uncertainty without losing your position or your credibility.",
+      "estimatedMinutes": 3,
+      "content": [
+        {
+          "type": "text",
+          "body": "There's a common trap in professional communication: the belief that acknowledging complexity makes you look weak, while projecting certainty makes you look strong.\n\nIn reality, the opposite is often true. **Confident people can hold multiple perspectives at once.** They can say 'There are two strong views on this, and here's where I land' — and it strengthens rather than undermines their position.\n\n**Balance** is the principle of presenting multiple perspectives where appropriate, without losing your own."
+        },
+        {
+          "type": "keypoint",
+          "body": "Acknowledging what's uncertain is a sign of credibility, not weakness. People trust those who can see the full picture — not those who pretend complexity doesn't exist."
+        },
+        {
+          "type": "text",
+          "body": "**The difference between balance and hedging:**\n\n**Balanced:** *'There are two strong views on this. One argument is X; the other is Y. My position is Z, because [reason].'*\n\n**Hedging:** *'Well, it could be X, or it might be Y, it's hard to say, there are many perspectives, really it depends...'*\n\nThe distinction is whether you still have a position at the end. Balanced communication acknowledges complexity — then takes a stand. Hedging uses complexity as a way to avoid committing.\n\n**When to present multiple perspectives:**\n- When a reasonable person could disagree with your view\n- When there are genuine trade-offs that affect the decision\n- When you're presenting to a group who hold different views\n\n**When not to:**\n- When you actually know the answer and are hedging out of anxiety\n- When false balance creates confusion rather than useful nuance"
+        },
+        {
+          "type": "keypoint",
+          "body": "Balance means: 'I've seen the full picture, and here's where I land.' It's the combination of openness and position that builds trust."
+        }
+      ],
+      "personaVariants": {
+        "starting-out": {
+          "introContext": "Presenting balanced views can feel like you don't know enough to take a position. This module clarifies the difference between genuinely not knowing and avoiding commitment out of anxiety."
+        },
+        "corporate": {
+          "introContext": "In environments where appearing wrong is costly, people over-hedge. This module shows how to acknowledge nuance while still leading with a clear position."
+        },
+        "high-performer": {
+          "introContext": "High performers sometimes use thoroughness as a form of hedging — presenting so many sides that their actual recommendation gets lost. This module addresses that pattern directly."
+        },
+        "emerging-leader": {
+          "introContext": "New leaders often struggle with the balance between being open to input and being seen as decisive. This module gives you the language to do both at once."
+        }
+      },
+      "questions": [
+        {
+          "questionId": "q-mod005-1",
+          "text": "What is the key difference between 'balance' and 'hedging' according to the module?",
+          "options": [
+            { "optionId": "a", "text": "Balance uses more data; hedging relies on opinion", "correct": false },
+            { "optionId": "b", "text": "Balance acknowledges multiple views but still takes a position; hedging avoids commitment", "correct": true },
+            { "optionId": "c", "text": "Balance is appropriate for leaders; hedging is what junior staff do", "correct": false },
+            { "optionId": "d", "text": "There is no meaningful difference — both involve presenting more than one view", "correct": false }
+          ],
+          "explanation": "The module is clear: balance means acknowledging complexity and then landing on a position. Hedging uses complexity to avoid committing. The question to ask yourself is: do I still have a clear view at the end?"
+        },
+        {
+          "questionId": "q-mod005-2",
+          "text": "According to the module, when is presenting multiple perspectives NOT appropriate?",
+          "options": [
+            { "optionId": "a", "text": "When you are in a senior role and expected to be decisive", "correct": false },
+            { "optionId": "b", "text": "When you are presenting in writing rather than in person", "correct": false },
+            { "optionId": "c", "text": "When you actually know the answer and are hedging out of anxiety", "correct": true },
+            { "optionId": "d", "text": "When the topic is technical and the audience is non-expert", "correct": false }
+          ],
+          "explanation": "False balance — presenting multiple sides when you actually have a clear view — is a form of anxiety-driven avoidance. The module is specific: balance is for genuine complexity, not for managing the fear of being wrong."
+        },
+        {
+          "questionId": "q-mod005-3",
+          "text": "The module says 'confident people can hold multiple perspectives at once.' What does this mean in practice?",
+          "options": [
+            { "optionId": "a", "text": "They change their position frequently based on new input", "correct": false },
+            { "optionId": "b", "text": "They avoid expressing opinions until they've heard all sides", "correct": false },
+            { "optionId": "c", "text": "They can acknowledge competing views without losing their own position", "correct": true },
+            { "optionId": "d", "text": "They present all options equally and let others decide", "correct": false }
+          ],
+          "explanation": "Holding multiple perspectives doesn't mean not having one. The skill is being able to say 'I can see why someone would argue X, and my view is Y' — in a way that demonstrates awareness without giving up your position."
+        }
+      ]
+    },
+    {
+      "moduleId": "mod-006",
+      "order": 6,
+      "title": "Putting the Framework Into Practice",
+      "topic": "Habits",
+      "description": "How to apply all five principles consistently — and build the habits that make confident communication second nature.",
+      "estimatedMinutes": 3,
+      "content": [
+        {
+          "type": "text",
+          "body": "You've now covered all five principles of the Confidence Framework: Clarity, Context, Actionability, Balance, and Confidence. The question now is simple: **how do you make them stick?**\n\nKnowledge fades. Frameworks go stale if they're not used. What creates lasting change is building the habit of applying these principles in your real, everyday professional interactions — especially the ones that feel uncomfortable."
+        },
+        {
+          "type": "keypoint",
+          "body": "The framework is most valuable under pressure — in a difficult conversation, a high-stakes meeting, or a moment when you're uncertain. That's when practising it in advance pays off."
+        },
+        {
+          "type": "text",
+          "body": "**A practical structure for applying the framework:**\n\nBefore any significant communication — a presentation, a feedback conversation, an important email — run through five quick questions:\n\n1. **Clarity**: What is my single main point? Am I leading with it?\n2. **Context**: Who is this for? What do they know, and what do they need right now?\n3. **Actionability**: What do I want them to do next? Have I said that clearly?\n4. **Balance**: Is there a competing perspective I should acknowledge? Do I still have a position?\n5. **Confidence**: Does my communication help them feel informed and capable — or does it confuse or diminish?\n\nThis five-point check takes less than a minute. With practice, it becomes automatic."
+        },
+        {
+          "type": "keypoint",
+          "body": "Confidence in communication is built through repetition. Every time you apply the framework — even imperfectly — you are building the habit."
+        }
+      ],
+      "personaVariants": {
+        "starting-out": {
+          "introContext": "Applying this framework consistently early in your career compounds over time. The habits you build now are the foundation of how you'll communicate as you progress."
+        },
+        "corporate": {
+          "introContext": "In fast-moving environments, having a quick mental checklist reduces the cognitive load of high-stakes communication — and keeps your standards consistent even when you're under pressure."
+        },
+        "high-performer": {
+          "introContext": "For high performers, the framework provides a useful constraint: rather than over-preparing, run the five questions and trust the structure."
+        },
+        "emerging-leader": {
+          "introContext": "Using the framework consistently makes your communication predictable in the best sense — your team will come to know that your contributions are clear, relevant, actionable, and honest."
+        }
+      },
+      "questions": [
+        {
+          "questionId": "q-mod006-1",
+          "text": "What is the purpose of the five-question framework check described in this module?",
+          "options": [
+            { "optionId": "a", "text": "To assess whether you are ready to communicate at a senior level", "correct": false },
+            { "optionId": "b", "text": "A quick pre-communication review to ensure each principle is applied", "correct": true },
+            { "optionId": "c", "text": "To identify which of the five principles you are weakest on", "correct": false },
+            { "optionId": "d", "text": "A self-scoring system for tracking your communication performance", "correct": false }
+          ],
+          "explanation": "The five questions are a fast, practical check — one question per principle — to apply before significant communication. The goal is to make the framework automatic over time, not to score or rank yourself."
+        },
+        {
+          "questionId": "q-mod006-2",
+          "text": "The module says the framework is 'most valuable under pressure.' Why?",
+          "options": [
+            { "optionId": "a", "text": "Because people judge your communication most harshly in difficult situations", "correct": false },
+            { "optionId": "b", "text": "Because pressure is when the habits built through practice kick in and prevent poor communication", "correct": true },
+            { "optionId": "c", "text": "Because the framework was specifically designed for crisis situations", "correct": false },
+            { "optionId": "d", "text": "Because pressure situations require more preparation than normal interactions", "correct": false }
+          ],
+          "explanation": "Pressure is when instincts take over — and instincts reflect your habits. By practising the framework in lower-stakes situations, you build habits that kick in automatically when it matters most."
+        },
+        {
+          "questionId": "q-mod006-3",
+          "text": "Which of the five principles addresses the question: 'Does my communication help others feel informed and capable?'",
+          "options": [
+            { "optionId": "a", "text": "Clarity", "correct": false },
+            { "optionId": "b", "text": "Context", "correct": false },
+            { "optionId": "c", "text": "Balance", "correct": false },
+            { "optionId": "d", "text": "Confidence", "correct": true }
+          ],
+          "explanation": "The Confidence principle is about the effect of your communication on others — does it help them feel more informed and capable? This distinguishes communication that builds from communication that diminishes or confuses."
+        }
+      ]
+    }
+  ]
+}
